@@ -1,0 +1,4 @@
+﻿myenv/
+frontend/node_modules/
+__pycache__/
+.env
